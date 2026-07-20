@@ -10,6 +10,7 @@ app.use(cors(
         "http://localhost:5173",
         "http://localhost:5174",
         "http://localhost:3000",
+        "http://16.16.141.81:5173"
         // add production url
     ],
     credentials : true,
